@@ -1,0 +1,11 @@
+# Formalization catalogue
+# Top-line results, associated papers, and formalization status.
+# Formalized top-line results: 0 of 1.
+
+results:
+  - family: "001"
+    title: "Satellite knots with Seifert fibred 0-surgery"
+    paper: "preprints/Satellite-knots-with-Seifert-fibred-0-surgery-December-14-2026/paper.pdf"
+    status: "not formalized"
+    lean: null
+    verification: null

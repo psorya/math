@@ -14,19 +14,19 @@ In our view, these manuscripts are best understood as a form of polished academi
 
 The current catalogue contains 1 manuscript organized into 1 family. A family groups related papers, which may include a principal result, companion arguments, consequences, or alternative proofs. Each family is classified by mathematical discipline.
 
-- [`overview.pdf`](overview.pdf): descriptions of the families.
-- [`CONTENTS.md`](CONTENTS.md): manuscript map to individual papers and supporting materials.
-- [`preprints/`](preprints/): PDFs, source files, and manuscript-specific citation and build instructions.
-- [`lean/`](lean/): formal proof library. The repository has ~0% top-line results formalized.
-- [`history.md`](history.md): update log.
+* Start with the [overview](overview.pdf) for descriptions of the families.
+* Use the [manuscript map](CONTENTS.md) to find individual papers and their supporting materials.
+* The [`preprints/`](preprints/) directory contains PDFs, source files, and manuscript-specific citation and build instructions.
+* The [Lean library](lean/README.md) and [formalization catalogue](lean/formalization.yaml) describe the available formal proofs, their associated papers, and verification configurations. The repository has ~0% top-line results formalized.
+* Updates to the repo are described in the [history](history.md).
 
 ### Reasoning traces
 
-Unabridged transcripts of the discussion between the mathematician and the model are provided for 1 result (family: subject):
+We are also releasing unabridged transcripts of the mathematician's discussion with the model, covering the following results:
 
-- 001: Satellite knots with Seifert fibred 0-surgery
-
-Transcripts live in [`reasoning-traces/`](reasoning-traces/).
+| Family | Subject |
+| --- | --- |
+| 001 | [Satellite knots with Seifert fibred 0-surgery](reasoning-traces/satellite-knots-seifert-fibred-0-surgery.pdf) |
 
 ## How the results were produced
 
