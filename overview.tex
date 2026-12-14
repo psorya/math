@@ -1,0 +1,82 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\title{Mathematics manuscript collection: overview of result families}
+\author{Patricia Sorya}
+\date{December 14, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This document describes the result families in the collection. The current
+catalogue contains 1 manuscript organized into 1 family. A family groups related
+papers, which may include a principal result, companion arguments, consequences,
+or alternative proofs. Each family is classified by mathematical discipline. The
+manuscripts were produced by a human mathematician with the assistance of a
+publicly released Anthropic model (Claude Opus 5.5). Approximately 1 problem was
+posed over the course of the evaluation. Formalized top-line results: 0 of 1.
+\end{abstract}
+
+\section*{Summary by discipline}
+
+\begin{center}
+\begin{tabular}{lcc}
+\hline
+Discipline & Families & Manuscripts \\
+\hline
+Geometric topology & 1 & 1 \\
+\hline
+Total & 1 & 1 \\
+\hline
+\end{tabular}
+\end{center}
+
+\section{Geometric topology}
+
+\subsection*{001. Satellite knots with Seifert fibred 0-surgery}
+
+\paragraph{Result.} Let $K$ be a satellite knot in $S^3$. Then the 0-surgery
+$S^3_K(0)$ is Seifert fibred if and only if $K = T_{a,b}\#T_{c,d}$ for some
+non-trivial torus knots $T_{a,b}$ and $T_{c,d}$ with $ab+cd=0$. In particular,
+the 0-surgery along a prime satellite knot is never Seifert fibred.
+
+\paragraph{Context.} By Thurston's geometrization, a closed orientable
+3-manifold obtained by surgery along a knot is either hyperbolic or reducible,
+toroidal or Seifert fibred, and these properties are not mutually exclusive.
+Toroidal Seifert fibred surgeries appear to be rare: among torus knots and
+Montesinos knots, the only example is the 0-surgery along the trefoil. For a
+satellite knot, the essential torus in its exterior remains incompressible in
+all but at most three surgeries, so apart from finitely many slopes, a Seifert
+fibred surgery along a satellite knot is toroidal. The family answers a question
+of Jennifer Hom on the existence of a prime satellite knot with Seifert fibred
+0-surgery. The answer is no.
+
+\paragraph{Examples.} The family contains the generalized square knots
+$T_{a,b}\#T_{-a,b}$. It also contains connected sums of torus knots that are not
+mirror images of each other, such as $T_{5,6}\#T_{-3,10}$. The smallest value of
+$|ab| = |cd|$ for which such an example occurs is $30 = 2\cdot 15 = 3\cdot 10 =
+5\cdot 6$. The resulting manifolds are toroidal Seifert fibred with base orbifold
+$S^2(|a|,|b|,|c|,|d|)$.
+
+\paragraph{Method.} For composite knots, the JSJ decomposition of integral
+surgeries along $K_1\#K_2$ is determined, using a description of
+$S^3_K(p/1)$ as a gluing of the exteriors of the summands. For a prime satellite
+knot $P(J)$ with Seifert fibred 0-surgery, Gabai's theorem on surgeries in solid
+tori, a homology computation and Greene's bound on lens space summands show that
+the pattern has winding number one. Filling the pattern space then yields
+$S^3$, and a theorem of Baker and Motegi on non-characterizing slopes, combined
+with the result of Ni and Zhang that torus knots have infinitely many integer
+characterizing slopes, shows that the pattern is a composing space.
+This contradicts primality.
+
+\paragraph{Manuscripts.}
+\begin{enumerate}
+\item \emph{Satellite knots with Seifert fibred 0-surgery}, December 14, 2026.
+Principal result. Lean formalization: not available. Reasoning trace: available.
+\end{enumerate}
+
+\end{document}
