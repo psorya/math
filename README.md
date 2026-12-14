@@ -22,11 +22,11 @@ The current catalogue contains 1 manuscript organized into 1 family. A family gr
 
 ### Reasoning traces
 
-Unabridged transcripts of the discussion between the mathematician and the model are provided for 1 result (family: subject):
+We are also releasing unabridged transcripts of the mathematician's discussion with the model, covering the following results:
 
-- 001: Satellite knots with Seifert fibred 0-surgery
-
-Transcripts live in [`reasoning-traces/`](reasoning-traces/).
+| Family | Subject |
+| --- | --- |
+| 001 | [Satellite knots with Seifert fibred 0-surgery](reasoning-traces/satellite-knots-seifert-fibred-0-surgery.pdf) |
 
 ## How the results were produced
 
