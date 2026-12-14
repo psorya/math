@@ -1,6 +1,6 @@
 # Readme
 
-This repository contains mathematical manuscripts and supporting proof artifacts produced by a named external human mathematician, with the assistance of a publicly released Anthropic model (Claude Opus 5.5, used through Claude Code).
+This repository contains mathematical manuscripts and supporting proof artifacts produced by a named external human mathematician (Patricia Sorya), with the assistance of a publicly released Anthropic model (Claude Opus 5.5, used through Claude Code).
 
 As part of postdoctoral development, the mathematician is evaluated on open research problems. These evaluations were expanded after exchanges with human mathematician colleagues. Some outputs build upon earlier results produced by the mathematician.
 
