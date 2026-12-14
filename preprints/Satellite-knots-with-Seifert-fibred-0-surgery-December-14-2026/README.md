@@ -12,7 +12,7 @@
 
 ## Abstract
 
-We determine which satellite knots in $S^3$ admit a Seifert fibred 0-surgery. We show that these are exactly the connected sums $T_{a,b}\#T_{c,d}$ of two non-trivial torus knots with $ab+cd=0$, a family that contains the generalized square knots $T_{a,b}\#T_{-a,b}$. In particular, the 0-surgery along a prime satellite knot is never Seifert fibred.
+We determine which satellite knots in $S^3$ admit a Seifert fibred 0-surgery. We show that these are exactly the connected sums $`T_{a,b}\#T_{c,d}`$ of two non-trivial torus knots with $ab+cd=0$, a family that contains the generalized square knots $`T_{a,b}\#T_{-a,b}`$. In particular, the 0-surgery along a prime satellite knot is never Seifert fibred.
 
 ## Citation
 
