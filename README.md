@@ -16,7 +16,7 @@ The current catalogue contains 1 manuscript organized into 1 family. A family gr
 
 * Start with the [overview](overview.pdf) for descriptions of the families.
 * Use the [manuscript map](CONTENTS.md) to find individual papers and their supporting materials.
-* The `preprints/` directory contains PDFs, source files, and manuscript-specific citation and build instructions.
+* The [`preprints/`](preprints/) directory contains PDFs, source files, and manuscript-specific citation and build instructions.
 * The [Lean library](lean/README.md) and [formalization catalogue](lean/formalization.yaml) describe the available formal proofs, their associated papers, and verification configurations. The repository has ~0% top-line results formalized.
 * Updates to the repo are described in the [history](history.md).
 
