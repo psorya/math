@@ -2,13 +2,13 @@
 
 This repository contains mathematical manuscripts and supporting proof artifacts produced by a named external human mathematician, with the assistance of a publicly released Anthropic model (Claude Opus 5.5, used through Claude Code).
 
-As part of postdoctoral development, the mathematician is evaluated on open research problems. These evaluations were expanded after a colleague asked a question. Some outputs build upon earlier results produced by the mathematician.
+As part of postdoctoral development, the mathematician is evaluated on open research problems. These evaluations were expanded after exchanges with human mathematician colleagues. Some outputs build upon earlier results produced by the mathematician.
 
-This collection includes results at different stages of verification. Not all have accompanying Lean formalizations. We will continue to update this repository with Lean formalizations as we obtain them.
+This collection includes results verified by a human mathematician, at different stages of peer review and formal verification. Not all have accompanying Lean formalizations. We will continue to update this repository with Lean formalizations as we obtain them.
 
 Some of the unformalized results could have issues. We will endeavor to fix any such issues quickly. We are also exploring journal-hosted repositories for these materials.
 
-In our view, these manuscripts are best understood as a form of polished academic papers, rather than raw research data. We defer to the math community completely on matters of credit, precedence, and concurrent work.
+In our view, these manuscripts are best understood as a form of polished academic papers, rather than raw research data. We do not defer to the math community on matters of credit, precedence, and concurrent work, as these are responsibilities a mathematician assumes when claiming a result.
 
 ## Navigating the collection
 
