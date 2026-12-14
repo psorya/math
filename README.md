@@ -14,11 +14,11 @@ In our view, these manuscripts are best understood as a form of polished academi
 
 The current catalogue contains 1 manuscript organized into 1 family. A family groups related papers, which may include a principal result, companion arguments, consequences, or alternative proofs. Each family is classified by mathematical discipline.
 
-- See the [overview](overview.pdf) for descriptions of the families.
-- The [manuscript map](CONTENTS.md) lists individual papers and supporting materials.
-- [`preprints/`](preprints/) contains PDFs, source files, and manuscript-specific citation and build instructions.
-- The [Lean library](lean/) contains formal proofs, associated papers, and verification configurations. The repository has ~0% top-line results formalized.
-- Updates to the repository are recorded in the [history](history.md).
+* Start with the [overview](overview.pdf) for descriptions of the families.
+* Use the [manuscript map](CONTENTS.md) to find individual papers and their supporting materials.
+* The `preprints/` directory contains PDFs, source files, and manuscript-specific citation and build instructions.
+* The [Lean library](lean/) describes the available formal proofs, their associated papers, and verification configurations. The repository has ~0% top-line results formalized.
+* Updates to the repo are described in the [history](history.md).
 
 ### Reasoning traces
 
