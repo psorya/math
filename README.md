@@ -28,8 +28,6 @@ We are also releasing unabridged transcripts of the mathematician's discussion w
 | --- | --- |
 | 001 | [Satellite knots with Seifert fibred 0-surgery](reasoning-traces/satellite-knots-seifert-fibred-0-surgery/index.pdf) |
 
-A literature search was done in an earlier, separate chat with the model, which the first session refers to as the "other conversation."
-
 ## How the results were produced
 
 The vast majority of results were obtained with the same procedure. The mathematician provided the strategy of the proof, the statements of the main lemmas, sketches of their proofs, and the results from the literature on which they rely. The model was used to turn these sketches into written proofs, to identify gaps and propose ways to fill them, to propose proofs of routine steps, to check computations and the logical structure of the arguments, to locate statements in the literature, and to help with the writing and the LaTeX formatting.
