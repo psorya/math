@@ -26,7 +26,7 @@ We are also releasing unabridged transcripts of the mathematician's discussion w
 
 | Family | Subject |
 | --- | --- |
-| 001 | [Satellite knots with Seifert fibred 0-surgery](reasoning-traces/satellite-knots-seifert-fibred-0-surgery/index.html) |
+| 001 | [Satellite knots with Seifert fibred 0-surgery](reasoning-traces/satellite-knots-seifert-fibred-0-surgery/index.pdf) |
 
 A literature search was done in an earlier, separate chat with the model, which the first session refers to as the "other conversation."
 
