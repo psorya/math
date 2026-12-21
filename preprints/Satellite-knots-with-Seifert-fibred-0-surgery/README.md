@@ -2,7 +2,7 @@
 
 **Author:** Patricia Sorya
 
-**Date:** December 14, 2026
+**Date:** December 20, 2026
 
 **arXiv:** [2612.29537](https://arxiv.org/abs/2612.29537)
 
